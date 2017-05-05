@@ -9,9 +9,9 @@ require 'pasteboard'
 
 Pasteboard.new.put [[ Pasteboard::Type::HTML, ARGF.read ]]
 ```
-
+ * Make sure you have ruby installed (one version ships with OS X, so you should be good), `ruby -v`.
  * Copy the script into a file in `/usr/local/bin/` (or any other location that is in your path).
- * Make the script executable `chmod +x /path/to/script`.
+ * Make the script executable, `chmod +x /path/to/script`.
  * Install the gem, `gem install pasteboard`.
 
 And you are good to go.
