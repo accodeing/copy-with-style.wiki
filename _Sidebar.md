@@ -1,1 +1,1 @@
-[Home](/home)
+[Home](/my-codeworks/copy-with-style/wiki)
